@@ -1,6 +1,6 @@
-# IIFA 위험 바이러스 변이 예측 모델 (`viral_escape_plm`)
+# MSA-Pairformer 기반 바이러스 변이 예측 모델 (`viral_mutation_score`)
 
-단백질 공진화(MSA)와 3차원 숙주-바이러스 결합 구조를 기반으로 고위험 바이러스 단일 변이를 Zero-shot / LoRA 미세조정으로 예측하고 시각화하는 통합 연구·시연 파이프라인입니다.
+Martin Steinegger 연구팀의 **MSA-Pairformer**를 바이러스 다중서열정렬(Viral MSA)로 미세조정(LoRA)하여, 숙주-바이러스 3차원 결합 계면과 단일 아미노산 변이 적합도(Fitness Score)를 예측하고 시각화하는 통합 파이프라인입니다.
 
 ---
 

@@ -10,7 +10,7 @@ import matplotlib.pyplot as plt
 
 # --- Page Configuration ---
 st.set_page_config(
-    page_title="IIFA 위험 바이러스 변이 예측 모델 (Live 4090)",
+    page_title="MSA-Pairformer 기반 바이러스 변이 예측 모델 (Live 4090)",
     layout="wide",
     initial_sidebar_state="collapsed",
 )
@@ -670,21 +670,13 @@ def inject_hover_linking_script():
 
 
 # --- Single-Block Full-Width Compact Title Header (Balanced Spacing) ---
-LOGO_PATH = os.path.join(BASE_DIR, "iifa_logo.png")
-_logo_img_html = ""
-if os.path.exists(LOGO_PATH):
-    with open(LOGO_PATH, "rb") as _lf:
-        _logo_b64 = base64.b64encode(_lf.read()).decode("utf-8")
-    _logo_img_html = f'<img src="data:image/png;base64,{_logo_b64}" style="height:46px; width:auto; display:block; margin:0;" alt="IIFA Logo">'
-
 st.markdown(
-    f'<div class="top-header-bar">'
-    f'<div class="top-header-main">'
-    f'{_logo_img_html}'
-    f'<span class="main-title">위험 바이러스 변이 예측 모델</span>'
-    f'</div>'
-    f'<div class="sub-title">바이러스가 인체 세포에 결합하는 부위를 AI로 분석하여, 실제로 출현할 위험이 높은 돌연변이를 사전 예측하는 시스템</div>'
-    f'</div>',
+    '<div class="top-header-bar">'
+    '<div class="top-header-main">'
+    '<span class="main-title">MSA-Pairformer 기반 바이러스 변이 예측 모델</span>'
+    '</div>'
+    '<div class="sub-title">Martin Steinegger 연구팀의 MSA-Pairformer를 바이러스 MSA로 미세조정(LoRA)하여 숙주-바이러스 결합 계면 및 변이 적합도를 예측 (RTX 4090 연동)</div>'
+    '</div>',
     unsafe_allow_html=True,
 )
 
