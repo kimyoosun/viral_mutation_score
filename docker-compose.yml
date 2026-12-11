@@ -1,0 +1,16 @@
+services:
+  dashboard:
+    build: .
+    container_name: iifa-viral-escape-dashboard
+    ports:
+      - 8502:8502
+    volumes:
+      - ./dashboard/remote_runs:/app/dashboard/remote_runs
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    restart: unless-stopped

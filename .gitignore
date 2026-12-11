@@ -1,0 +1,29 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Logs & Temporary Runtime Files
+*.log
+*.tmp
+.DS_Store
+.ipynb_checkpoints/
+
+# Runtime / Ephemeral Outputs
+dashboard/remote_runs/
+dashboard/remote_io/
+interactome/pdb_raw/
+interactome/results/
+
+# Large Datasets & Model Caches
+priority-viruses/
+hf_cache/
+*.tar
+*.tar.gz
+*.tar.index
+*.m8
